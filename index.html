@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#59198a">
+  <meta name="description" content="Measure your cock ring circumference, convert it to diameter, and learn how to compare your measurements with a ring's actual fit range.">
+  <title>Cock Ring Size Finder: Measure Circumference & Diameter | Anesidora</title>
+  <link rel="canonical" href="https://anesidoralove.com/tools/cock-ring-size-finder/">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="asr-page">
+    <div class="asr-shell">
+      <header class="asr-header">
+        <a class="asr-brand" href="https://anesidoralove.com/" aria-label="Anesidora home">ANESIDORA<span class="asr-brand-dot">.</span></a>
+        <span class="asr-header-note">FREE SIZE GUIDE</span>
+      </header>
+
+      <section class="asr-hero" aria-labelledby="asr-title">
+        <div class="asr-hero-copy">
+          <span class="asr-eyebrow">A BETTER WAY TO FIND YOUR FIT</span>
+          <h1 id="asr-title">Cock ring size finder<span>.</span></h1>
+          <p>Measure the place your ring will sit. We’ll convert your circumference to a diameter you can use when checking a product’s size chart.</p>
+          <a class="asr-text-link" href="#asr-guide">How to measure <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="asr-hero-art" aria-hidden="true">
+          <div class="asr-orbit asr-orbit-back"></div>
+          <div class="asr-orbit asr-orbit-front"></div>
+          <div class="asr-art-caption">MEASURE <span>→</span> CONVERT <span>→</span> COMPARE</div>
+        </div>
+      </section>
+
+      <div class="asr-layout">
+        <section class="asr-panel asr-tool" aria-labelledby="asr-tool-title">
+          <div class="asr-panel-heading"><span class="asr-step-tag">01 / FIND YOUR MEASUREMENT</span><h2 id="asr-tool-title">Start with your circumference</h2><p>Use a soft string or flexible tape. Measure around the exact spot where you plan to wear the ring.</p></div>
+
+          <form id="asr-form" novalidate>
+            <fieldset class="asr-fieldset">
+              <legend>Where will you wear it?</legend>
+              <div class="asr-choice-grid">
+                <label class="asr-choice"><input type="radio" name="placement" value="shaft" checked><span class="asr-choice-body"><strong>Penis only</strong><small>Around the shaft where the ring will rest</small></span></label>
+                <label class="asr-choice"><input type="radio" name="placement" value="base"><span class="asr-choice-body"><strong>Penis + testicles</strong><small>Around the base and behind the testicles</small></span></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="asr-fieldset">
+              <legend>What type of ring are you considering?</legend>
+              <div class="asr-choice-grid asr-choice-grid-three">
+                <label class="asr-choice"><input type="radio" name="ringType" value="stretchy" checked><span class="asr-choice-body"><strong>Stretchy</strong><small>Flexible silicone</small></span></label>
+                <label class="asr-choice"><input type="radio" name="ringType" value="adjustable"><span class="asr-choice-body"><strong>Adjustable</strong><small>Opens or resizes</small></span></label>
+                <label class="asr-choice"><input type="radio" name="ringType" value="rigid"><span class="asr-choice-body"><strong>Rigid</strong><small>Does not stretch</small></span></label>
+              </div>
+            </fieldset>
+
+            <div class="asr-measure-head"><label for="asr-soft">Soft circumference <span aria-hidden="true">*</span></label><div class="asr-unit-switch" role="group" aria-label="Measurement unit"><button type="button" class="asr-unit is-active" data-unit="cm" aria-pressed="true">cm</button><button type="button" class="asr-unit" data-unit="in" aria-pressed="false">in</button></div></div>
+            <div class="asr-input-row"><input id="asr-soft" name="soft" type="number" inputmode="decimal" min="0.1" step="any" placeholder="e.g. 14.5" required aria-describedby="asr-soft-help asr-error"><span class="asr-input-unit" data-unit-display>cm</span></div>
+            <p class="asr-helper" id="asr-soft-help">Wrap the string snugly without causing pain. Mark where the ends meet, then lay it against a ruler.</p>
+
+            <label class="asr-secondary-label" for="asr-erect">Erect circumference <span class="asr-optional">OPTIONAL CROSS-CHECK</span></label>
+            <div class="asr-input-row"><input id="asr-erect" name="erect" type="number" inputmode="decimal" min="0.1" step="any" placeholder="e.g. 15" aria-describedby="asr-erect-help asr-error"><span class="asr-input-unit" data-unit-display>cm</span></div>
+            <p class="asr-helper" id="asr-erect-help">Measure in the same position. We show both results separately rather than averaging them.</p>
+
+            <p class="asr-error" id="asr-error" role="alert" hidden></p>
+            <button class="asr-submit" type="submit">Calculate my size reference <span aria-hidden="true">→</span></button>
+            <p class="asr-privacy">Your measurements stay in your browser. This tool does not send or store them.</p>
+          </form>
+        </section>
+
+        <aside class="asr-panel asr-results" aria-labelledby="asr-results-title">
+          <span class="asr-step-tag">02 / YOUR SIZE REFERENCE</span>
+          <h2 id="asr-results-title">Your measurement, made useful.</h2>
+          <div id="asr-empty" class="asr-empty"><div class="asr-empty-icon" aria-hidden="true">◌</div><p>Enter your circumference to see the equivalent diameter and what to check before choosing a ring.</p></div>
+          <div id="asr-output" class="asr-output" aria-live="polite" hidden>
+            <p class="asr-output-kicker" id="asr-placement"></p>
+            <div class="asr-number-card"><span class="asr-card-label">SOFT MEASUREMENT · EQUIVALENT DIAMETER</span><div><strong id="asr-diameter-mm"></strong><span>mm</span></div><small id="asr-diameter-in"></small></div>
+            <div class="asr-stat-row"><div><span>Measured circumference</span><strong id="asr-circumference"></strong></div><div id="asr-erect-row" hidden><span>Erect cross-check</span><strong id="asr-erect-diameter"></strong></div></div>
+            <p id="asr-difference" class="asr-difference" hidden></p>
+            <div class="asr-result-advice"><h3>Before you choose a ring</h3><p id="asr-type-advice"></p><p>Use the maker’s <strong>inner diameter or stated fit range</strong> for the same wearing position. Material, stretch, and ring shape affect the feel. The equivalent diameter above is a measurement reference, <strong>not a guaranteed ring size</strong>.</p></div>
+          </div>
+          <div class="asr-safety"><span aria-hidden="true">✳</span><p><strong>Comfort comes first.</strong> Remove a ring immediately if you feel pain, numbness, or notice a concerning color change. A <a href="https://www.sextherapylondon.nhs.uk/sexual-difficulties/our-self-help-booklets/getting-and-keeping-erections/print" target="_blank" rel="noopener noreferrer">NHS sexual health guide</a> recommends wearing a cock ring for no more than 20 minutes at a time.</p></div>
+          <a class="asr-shop-link" href="https://anesidoralove.com/product-category/all-sex-toys/vibrating-penis-rings/">Browse Anesidora penis rings <span aria-hidden="true">↗</span></a>
+        </aside>
+      </div>
+
+      <section class="asr-guide" id="asr-guide" aria-labelledby="asr-guide-title">
+        <span class="asr-step-tag">THE MEASURING GUIDE</span>
+        <h2 id="asr-guide-title">Three steps to a useful measurement.</h2>
+        <div class="asr-guide-grid"><article><span>01</span><h3>Choose the position</h3><p>A shaft ring and a ring worn behind the testicles need different measurements. Measure where the product will actually sit.</p></article><article><span>02</span><h3>Mark the circumference</h3><p>Wrap soft string around that spot without causing discomfort. Mark the overlap, straighten the string, and measure the marked length.</p></article><article><span>03</span><h3>Check the product chart</h3><p>Use the calculated diameter to read that product’s fit guidance. Flexible, adjustable, and rigid designs do not fit alike.</p></article></div>
+      </section>
+
+      <section class="asr-explore" aria-labelledby="asr-explore-title">
+        <div class="asr-section-heading"><div><span class="asr-step-tag">EXPLORE THE STYLES</span><h2 id="asr-explore-title">See how different rings are built.</h2></div><p>These are examples to explore after measuring, not automatic size matches. Check each product’s own fit details before choosing.</p></div>
+        <div class="asr-product-grid">
+          <a class="asr-product-card" href="https://anesidoralove.com/product/stretch-adjustable-penis-and-testicle-ring/"><span class="asr-product-photo"><img src="https://anesidoralove.com/wp-content/uploads/2026/09/Stretch-Adjustable-Penis-and-Testicle-Ring-3-600x600.webp" onerror="this.onerror=null;this.src='https://anesidoralove.com/wp-content/uploads/2026/09/Stretch-Adjustable-Penis-and-Testicle-Ring-3-300x300.webp';" alt="Stretch adjustable penis and testicle ring" width="600" height="600" loading="lazy" decoding="async"></span><span class="asr-product-copy"><small>ADJUSTABLE DESIGN</small><strong>Stretch – Adjustable Penis and Testicle Ring</strong><span>View product ↗</span></span></a>
+          <a class="asr-product-card" href="https://anesidoralove.com/product/s-hande-reversible-couple-cock-ring/"><span class="asr-product-photo"><img src="https://anesidoralove.com/wp-content/uploads/2026/09/S-HANDE-Reversible-Couple-Cock-Ring-2-600x600.webp" onerror="this.onerror=null;this.src='https://anesidoralove.com/wp-content/uploads/2026/09/S-HANDE-Reversible-Couple-Cock-Ring-2-300x300.webp';" alt="S-HANDE reversible couple cock ring" width="600" height="600" loading="lazy" decoding="async"></span><span class="asr-product-copy"><small>COUPLES DESIGN</small><strong>S-HANDE Reversible Couple Cock Ring</strong><span>View product ↗</span></span></a>
+          <a class="asr-product-card" href="https://anesidoralove.com/product/swivel-ring-vibrating-anal-plug-with-cock-ring/"><span class="asr-product-photo"><img src="https://anesidoralove.com/wp-content/uploads/2026/07/SwivelPulseAppProstateMassager_4_%E7%9C%8B%E5%9B%BE%E7%8E%8B-600x600.jpg" onerror="this.onerror=null;this.src='https://anesidoralove.com/wp-content/uploads/2026/07/SwivelPulseAppProstateMassager_4_%E7%9C%8B%E5%9B%BE%E7%8E%8B-300x300.jpg';" alt="Swivel ring vibrating anal plug with cock ring" width="600" height="600" loading="lazy" decoding="async"></span><span class="asr-product-copy"><small>RING + ANAL TOY</small><strong>Swivel Ring – Vibrating Anal Plug with Cock Ring</strong><span>View product ↗</span></span></a>
+        </div>
+        <p class="asr-collection-link">Want to see the full range? <a href="https://anesidoralove.com/product-category/all-sex-toys/vibrating-penis-rings/">Explore Anesidora’s penis rings</a>.</p>
+      </section>
+
+      <section class="asr-reading" aria-labelledby="asr-reading-title"><span class="asr-step-tag">KEEP EXPLORING</span><h2 id="asr-reading-title">Fit is only part of the choice.</h2><p class="asr-reading-intro">Once you have a size reference, compare the features and wearing styles that matter to you.</p><div class="asr-reading-grid">
+        <a href="https://anesidoralove.com/6-best-adjustable-cock-rings/"><small>01 / ADJUSTABILITY</small><strong>Find a ring you can fine-tune</strong><span>Compare adjustable cock rings and how their fit systems work. <b aria-hidden="true">↗</b></span></a>
+        <a href="https://anesidoralove.com/7-best-remote-control-cock-rings/"><small>02 / CONTROL</small><strong>Explore remote control rings</strong><span>See how control methods and ring designs differ. <b aria-hidden="true">↗</b></span></a>
+        <a href="https://anesidoralove.com/6-best-couples-cock-rings/"><small>03 / PARTNER PLAY</small><strong>Compare couples cock rings</strong><span>Look at designs made for shared stimulation. <b aria-hidden="true">↗</b></span></a>
+        <a href="https://anesidoralove.com/best-6-cock-ring-butt-plugs/"><small>04 / COMBINATION TOYS</small><strong>See ring and butt plug combinations</strong><span>Explore wearable designs that combine two functions. <b aria-hidden="true">↗</b></span></a>
+      </div></section>
+
+      <section class="asr-faq" aria-labelledby="asr-faq-title"><span class="asr-step-tag">QUICK ANSWERS</span><h2 id="asr-faq-title">A few things worth knowing.</h2><div class="asr-faq-grid"><article><h3>How does the calculator convert circumference to diameter?</h3><p>It divides circumference by π. For example, a 15 cm circumference is about 47.7 mm in equivalent circular diameter. This is a conversion, not a universal product size.</p></article><article><h3>Should I measure soft or erect?</h3><p>Start with a comfortable soft measurement and repeat in the same position when erect as a cross-check. Substantially different readings call for another measurement before selecting a ring.</p></article><article><h3>Can I use the same number for a metal ring?</h3><p>Do not treat the converted number as a metal ring recommendation. A rigid ring cannot stretch, so follow that maker’s sizing and removal guidance carefully; beginners may prefer an adjustable or stretchy option.</p></article></div></section>
+
+      <footer class="asr-footer"><span>ANESIDORA<span class="asr-brand-dot">.</span></span><p>Made to help you measure with more confidence.</p><small>Educational sizing reference. Individual product fit varies.</small></footer>
+    </div>
+  </main>
+  <script src="app.js" defer></script>
+</body>
+</html>

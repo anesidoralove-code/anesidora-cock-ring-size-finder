@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#59198a">
+  <meta name="description" content="Measure your cock ring circumference, convert it to diameter, and learn how to compare your measurements with a ring's actual fit range.">
+  <title>Cock Ring Size Finder: Measure Circumference & Diameter | Anesidora</title>
+  <link rel="canonical" href="https://anesidoralove.com/tools/cock-ring-size-finder/">
+  <style>
+.asr-page { --asr-ink:#281439; --asr-muted:#6d6476; --asr-violet:#59198a; --asr-pink:#e91d62; --asr-line:#eae4ee; --asr-paper:#fff; --asr-bg:#faf8fc; color:var(--asr-ink); background:var(--asr-bg); font:16px/1.55 Arial,Helvetica,sans-serif; min-height:100vh; }
+.asr-page *, .asr-page *::before, .asr-page *::after { box-sizing:border-box; }
+.asr-page a { color:inherit; }
+.asr-page button, .asr-page input { font:inherit; }
+.asr-page :focus-visible { outline:3px solid #b254f1; outline-offset:3px; }
+.asr-shell { max-width:1180px; padding:0 24px; margin:0 auto; }
+.asr-header { height:83px; display:flex; align-items:center; justify-content:space-between; }
+.asr-brand,.asr-footer>span { color:var(--asr-ink); font-size:19px; font-weight:900; letter-spacing:.055em; text-decoration:none; }
+.asr-brand-dot { color:var(--asr-pink); }
+.asr-header-note { color:#866b98; font-size:11px; font-weight:800; letter-spacing:.18em; }
+.asr-hero { background:linear-gradient(125deg,#381062 0%,#59198a 55%,#d62678 100%); color:#fff; min-height:322px; border-radius:24px; padding:52px 58px; display:grid; grid-template-columns:1.25fr .75fr; position:relative; overflow:hidden; }
+.asr-hero-copy { position:relative; z-index:1; max-width:600px; }
+.asr-eyebrow,.asr-step-tag { font-size:11px; font-weight:800; letter-spacing:.15em; }
+.asr-eyebrow { color:#ffcbdd; }
+.asr-hero h1 { margin:14px 0 13px; font-size:clamp(35px,4vw,53px); letter-spacing:-.05em; line-height:1.05; max-width:560px; }
+.asr-hero h1 span { color:#ff7aac; }
+.asr-hero p { color:#f2e6f8; max-width:540px; font-size:16px; margin:0 0 21px; }
+.asr-text-link { color:#fff!important; font-size:14px; font-weight:700; text-decoration:none; border-bottom:1px solid #eabce5; padding-bottom:4px; }
+.asr-hero-art { min-height:205px; position:relative; }
+.asr-orbit { position:absolute; border-radius:50%; transform:rotate(-20deg); }
+.asr-orbit-back { width:260px; height:220px; right:25px; top:5px; border:40px solid rgba(255,203,228,.19); box-shadow:0 0 0 1px rgba(255,255,255,.08); }
+.asr-orbit-front { width:185px; height:145px; right:75px; top:42px; border:27px solid rgba(255,255,255,.80); box-shadow:0 18px 42px #3d075e50,inset 0 0 18px #97398b55; }
+.asr-art-caption { position:absolute; right:0; bottom:-22px; font-size:10px; font-weight:700; letter-spacing:.15em; color:#f5cbe8; white-space:nowrap; }
+.asr-art-caption span { padding:0 6px; }
+.asr-layout { display:grid; grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr); gap:22px; align-items:start; margin:26px 0 0; }
+.asr-panel { background:var(--asr-paper); border:1px solid var(--asr-line); border-radius:20px; box-shadow:0 12px 36px rgba(57,28,77,.045); }
+.asr-tool { padding:34px 37px 31px; }
+.asr-step-tag { color:var(--asr-violet); }
+.asr-panel h2 { letter-spacing:-.035em; font-size:27px; line-height:1.18; margin:11px 0 8px; }
+.asr-panel-heading>p { font-size:14px; color:var(--asr-muted); margin:0 0 24px; }
+.asr-fieldset { border:0; padding:0; margin:0 0 23px; min-width:0; }
+.asr-fieldset legend,.asr-measure-head label,.asr-secondary-label { color:var(--asr-ink); font-size:13px; font-weight:800; margin-bottom:10px; }
+.asr-fieldset legend { padding:0 0 10px; }
+.asr-choice-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
+.asr-choice-grid-three { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.asr-choice { display:block; position:relative; cursor:pointer; }
+.asr-choice input { position:absolute; opacity:0; width:1px; height:1px; }
+.asr-choice-body { display:flex; flex-direction:column; justify-content:center; min-height:81px; padding:13px 14px; border:1px solid #e7e0ec; border-radius:12px; background:#fff; transition:border-color .15s,background .15s,box-shadow .15s; }
+.asr-choice-body strong { font-size:13px; line-height:1.25; }
+.asr-choice-body small { color:var(--asr-muted); font-size:11px; line-height:1.35; margin-top:5px; }
+.asr-choice input:checked + .asr-choice-body { background:#f9f2ff; border:2px solid #7822af; padding:12px 13px; box-shadow:0 2px 9px #7129a30e; }
+.asr-choice input:focus-visible + .asr-choice-body { outline:3px solid #b254f1; outline-offset:2px; }
+.asr-measure-head { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-top:7px; }
+.asr-measure-head label { margin:0; }
+.asr-measure-head label span { color:var(--asr-pink); }
+.asr-unit-switch { display:flex; background:#f1edf4; border-radius:9px; padding:3px; }
+.asr-unit { color:#61546b; border:0; background:transparent; padding:5px 12px; border-radius:7px; cursor:pointer; font-size:12px!important; font-weight:800!important; }
+.asr-unit.is-active { color:var(--asr-violet); background:#fff; box-shadow:0 1px 5px #28143915; }
+.asr-input-row { position:relative; }
+.asr-input-row input { width:100%; height:55px; padding:10px 50px 10px 16px; border:1px solid #dbd2e3; border-radius:11px; background:#fff; color:var(--asr-ink); font-size:17px; }
+.asr-input-row input:focus { border-color:var(--asr-violet); outline:2px solid #e8d5f3; }
+.asr-input-row input[aria-invalid="true"] { border-color:#bb2754; }
+.asr-input-row input::-webkit-inner-spin-button,.asr-input-row input::-webkit-outer-spin-button { -webkit-appearance:none; margin:0; }
+.asr-input-row input[type=number] { -moz-appearance:textfield; appearance:textfield; }
+.asr-input-unit { position:absolute; right:16px; top:15px; color:var(--asr-muted); font-size:13px; font-weight:700; }
+.asr-helper { font-size:12px; color:var(--asr-muted); margin:8px 0 20px; line-height:1.5; }
+.asr-secondary-label { display:flex; align-items:center; gap:10px; margin:0 0 9px; }
+.asr-optional { color:#936da6; font-size:10px; letter-spacing:.08em; }
+.asr-error { background:#fff0f3; color:#9c2049; padding:10px 12px; border-radius:8px; font-size:13px; }
+.asr-submit { width:100%; margin-top:7px; min-height:54px; display:flex; align-items:center; justify-content:space-between; padding:12px 19px; color:#fff; background:linear-gradient(105deg,var(--asr-violet),var(--asr-pink)); border:0; border-radius:10px; cursor:pointer; font-weight:800!important; font-size:14px!important; }
+.asr-submit:hover { filter:brightness(1.08); }
+.asr-submit span { font-size:20px; font-weight:400; }
+.asr-privacy { text-align:center; color:#84768d; margin:12px 0 0; font-size:11px; }
+.asr-results { padding:34px; }
+.asr-results h2 { margin-bottom:23px; }
+.asr-empty { min-height:235px; background:#f8f4fb; border-radius:14px; padding:42px 30px; text-align:center; display:grid; align-content:center; justify-items:center; }
+.asr-empty-icon { font-size:75px; line-height:1; color:#9e5bbd; }
+.asr-empty p { color:var(--asr-muted); font-size:14px; max-width:290px; margin:5px 0 0; }
+.asr-output-kicker { color:var(--asr-violet); font-weight:800; letter-spacing:.1em; font-size:10px; margin:0 0 10px; }
+.asr-number-card { background:linear-gradient(135deg,#551783,#9c299e 75%,#cf2d80); color:#fff; border-radius:14px; padding:20px 22px; }
+.asr-card-label { font-size:10px; font-weight:800; letter-spacing:.11em; color:#ebccf1; }
+.asr-number-card div { line-height:1.1; margin:9px 0 2px; }
+.asr-number-card strong { font-size:clamp(42px,5vw,63px); letter-spacing:-.055em; }
+.asr-number-card div span { margin-left:7px; font-size:19px; color:#ead9ef; }
+.asr-number-card small { color:#edd9f1; font-size:13px; }
+.asr-stat-row { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:15px; padding:21px 0; border-bottom:1px solid var(--asr-line); }
+.asr-stat-row>div { display:grid; gap:3px; }
+.asr-stat-row span { font-size:11px; color:var(--asr-muted); }
+.asr-stat-row strong { font-size:13px; }
+.asr-difference { background:#fff6eb; border-left:3px solid #d67b22; color:#765025; padding:11px 13px; font-size:12px; }
+.asr-result-advice h3 { font-size:15px; margin:20px 0 8px; }
+.asr-result-advice p { color:var(--asr-muted); font-size:13px; margin:0 0 12px; }
+.asr-result-advice strong { color:var(--asr-ink); }
+.asr-safety { display:flex; gap:12px; margin-top:22px; background:#fff3f6; border:1px solid #ffe0e8; border-radius:12px; padding:15px; }
+.asr-safety>span { color:#c72a5e; font-size:22px; line-height:1.2; }
+.asr-safety p { color:#693449; font-size:12px; margin:0; }
+.asr-safety a { text-decoration:underline; text-underline-offset:2px; }
+.asr-shop-link { display:flex; justify-content:space-between; font-size:13px; font-weight:800; text-decoration:none; margin-top:20px; color:var(--asr-violet)!important; }
+.asr-guide,.asr-faq { padding:64px 0 0; }
+.asr-guide h2,.asr-faq h2 { font-size:clamp(26px,3vw,34px); letter-spacing:-.04em; margin:8px 0 20px; }
+.asr-guide-grid,.asr-faq-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
+.asr-guide-grid article,.asr-faq-grid article { background:#fff; border:1px solid var(--asr-line); border-radius:15px; padding:22px; }
+.asr-guide-grid article>span { font-weight:900; color:var(--asr-pink); font-size:12px; }
+.asr-guide-grid h3,.asr-faq-grid h3 { font-size:16px; line-height:1.35; margin:12px 0 8px; }
+.asr-guide-grid p,.asr-faq-grid p { font-size:13px; color:var(--asr-muted); margin:0; }
+.asr-explore,.asr-reading { padding:64px 0 0; }
+.asr-section-heading { display:flex; justify-content:space-between; align-items:end; gap:28px; margin-bottom:21px; }
+.asr-section-heading h2,.asr-reading h2 { font-size:clamp(26px,3vw,34px); line-height:1.15; letter-spacing:-.04em; margin:8px 0 0; }
+.asr-section-heading>p { max-width:355px; color:var(--asr-muted); font-size:12px; margin:0 0 2px; }
+.asr-product-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
+.asr-product-card { display:flex; flex-direction:column; overflow:hidden; background:#fff; border:1px solid var(--asr-line); border-radius:16px; text-decoration:none; transition:transform .16s,box-shadow .16s; }
+.asr-product-card:hover,.asr-reading-grid a:hover { transform:translateY(-3px); box-shadow:0 15px 28px #35134417; }
+.asr-product-photo { display:block; aspect-ratio:1.3/1; background:#f7f4f8; overflow:hidden; }
+.asr-product-photo img { display:block; width:100%; height:100%; object-fit:contain; mix-blend-mode:multiply; }
+.asr-product-copy { display:flex; flex-direction:column; flex:1; gap:9px; padding:17px 19px 19px; }
+.asr-product-copy small { font-size:10px; letter-spacing:.12em; color:var(--asr-violet); font-weight:800; }
+.asr-product-copy strong { font-size:15px; line-height:1.35; }
+.asr-product-copy>span { margin-top:auto; color:var(--asr-violet); font-weight:800; font-size:12px; }
+.asr-collection-link { color:var(--asr-muted); font-size:13px; margin:18px 0 0; }
+.asr-collection-link a { color:var(--asr-violet); font-weight:800; text-decoration:underline; text-underline-offset:3px; }
+.asr-reading-intro { color:var(--asr-muted); font-size:13px; margin:11px 0 21px; }
+.asr-reading-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:13px; }
+.asr-reading-grid a { display:flex; flex-direction:column; gap:8px; padding:20px 22px; border-radius:14px; background:#fff; border:1px solid var(--asr-line); text-decoration:none; transition:transform .16s,box-shadow .16s; }
+.asr-reading-grid small { color:var(--asr-pink); font-weight:800; font-size:10px; letter-spacing:.12em; }
+.asr-reading-grid strong { font-size:16px; line-height:1.3; }
+.asr-reading-grid span { color:var(--asr-muted); font-size:12px; }
+.asr-reading-grid b { color:var(--asr-violet); font-size:15px; }
+.asr-footer { padding:53px 0 35px; margin-top:58px; border-top:1px solid var(--asr-line); display:flex; align-items:center; gap:20px; flex-wrap:wrap; }
+.asr-footer p { font-size:12px; color:var(--asr-muted); margin:0; }
+.asr-footer small { margin-left:auto; color:#8a7e91; font-size:11px; }
+.asr-page [hidden] { display:none!important; }
+@media(max-width:850px) { .asr-hero { padding:43px 36px; grid-template-columns:1fr .45fr; } .asr-orbit-back { right:-110px; } .asr-orbit-front { right:-80px; } .asr-art-caption { display:none; } .asr-layout { grid-template-columns:1fr; } .asr-results { display:block; } .asr-guide-grid,.asr-faq-grid { gap:10px; } .asr-section-heading { align-items:start; } }
+@media(max-width:620px) { .asr-shell { padding:0 14px; } .asr-header { height:68px; } .asr-brand { font-size:16px; } .asr-header-note { font-size:9px; } .asr-hero { min-height:auto; padding:39px 25px 43px; border-radius:16px; grid-template-columns:1fr; } .asr-hero h1 { font-size:37px; } .asr-hero p { font-size:14px; } .asr-hero-art { position:absolute; right:-100px; top:10px; opacity:.18; } .asr-layout { gap:14px; margin-top:15px; } .asr-tool,.asr-results { padding:25px 19px; border-radius:15px; } .asr-choice-grid-three { grid-template-columns:1fr 1fr; } .asr-choice-grid-three .asr-choice:last-child { grid-column:span 2; } .asr-choice-body { min-height:74px; } .asr-optional { font-size:9px; } .asr-guide,.asr-faq,.asr-explore,.asr-reading { padding-top:47px; } .asr-guide-grid,.asr-faq-grid,.asr-product-grid,.asr-reading-grid { grid-template-columns:1fr; } .asr-section-heading { display:block; } .asr-section-heading>p { margin:11px 0 0; } .asr-product-photo { aspect-ratio:1.55/1; } .asr-footer { padding-top:30px; margin-top:45px; gap:8px 14px; } .asr-footer small { margin-left:0; width:100%; } }
+
+</style>
+</head>
+<body>
+  <main class="asr-page">
+    <div class="asr-shell">
+      <header class="asr-header">
+        <a class="asr-brand" href="https://anesidoralove.com/" aria-label="Anesidora home">ANESIDORA<span class="asr-brand-dot">.</span></a>
+        <span class="asr-header-note">FREE SIZE GUIDE</span>
+      </header>
+
+      <section class="asr-hero" aria-labelledby="asr-title">
+        <div class="asr-hero-copy">
+          <span class="asr-eyebrow">A BETTER WAY TO FIND YOUR FIT</span>
+          <h1 id="asr-title">Cock ring size finder<span>.</span></h1>
+          <p>Measure the place your ring will sit. We’ll convert your circumference to a diameter you can use when checking a product’s size chart.</p>
+          <a class="asr-text-link" href="#asr-guide">How to measure <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="asr-hero-art" aria-hidden="true">
+          <div class="asr-orbit asr-orbit-back"></div>
+          <div class="asr-orbit asr-orbit-front"></div>
+          <div class="asr-art-caption">MEASURE <span>→</span> CONVERT <span>→</span> COMPARE</div>
+        </div>
+      </section>
+
+      <div class="asr-layout">
+        <section class="asr-panel asr-tool" aria-labelledby="asr-tool-title">
+          <div class="asr-panel-heading"><span class="asr-step-tag">01 / FIND YOUR MEASUREMENT</span><h2 id="asr-tool-title">Start with your circumference</h2><p>Use a soft string or flexible tape. Measure around the exact spot where you plan to wear the ring.</p></div>
+
+          <form id="asr-form" novalidate>
+            <fieldset class="asr-fieldset">
+              <legend>Where will you wear it?</legend>
+              <div class="asr-choice-grid">
+                <label class="asr-choice"><input type="radio" name="placement" value="shaft" checked><span class="asr-choice-body"><strong>Penis only</strong><small>Around the shaft where the ring will rest</small></span></label>
+                <label class="asr-choice"><input type="radio" name="placement" value="base"><span class="asr-choice-body"><strong>Penis + testicles</strong><small>Around the base and behind the testicles</small></span></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="asr-fieldset">
+              <legend>What type of ring are you considering?</legend>
+              <div class="asr-choice-grid asr-choice-grid-three">
+                <label class="asr-choice"><input type="radio" name="ringType" value="stretchy" checked><span class="asr-choice-body"><strong>Stretchy</strong><small>Flexible silicone</small></span></label>
+                <label class="asr-choice"><input type="radio" name="ringType" value="adjustable"><span class="asr-choice-body"><strong>Adjustable</strong><small>Opens or resizes</small></span></label>
+                <label class="asr-choice"><input type="radio" name="ringType" value="rigid"><span class="asr-choice-body"><strong>Rigid</strong><small>Does not stretch</small></span></label>
+              </div>
+            </fieldset>
+
+            <div class="asr-measure-head"><label for="asr-soft">Soft circumference <span aria-hidden="true">*</span></label><div class="asr-unit-switch" role="group" aria-label="Measurement unit"><button type="button" class="asr-unit is-active" data-unit="cm" aria-pressed="true">cm</button><button type="button" class="asr-unit" data-unit="in" aria-pressed="false">in</button></div></div>
+            <div class="asr-input-row"><input id="asr-soft" name="soft" type="number" inputmode="decimal" min="0.1" step="any" placeholder="e.g. 14.5" required aria-describedby="asr-soft-help asr-error"><span class="asr-input-unit" data-unit-display>cm</span></div>
+            <p class="asr-helper" id="asr-soft-help">Wrap the string snugly without causing pain. Mark where the ends meet, then lay it against a ruler.</p>
+
+            <label class="asr-secondary-label" for="asr-erect">Erect circumference <span class="asr-optional">OPTIONAL CROSS-CHECK</span></label>
+            <div class="asr-input-row"><input id="asr-erect" name="erect" type="number" inputmode="decimal" min="0.1" step="any" placeholder="e.g. 15" aria-describedby="asr-erect-help asr-error"><span class="asr-input-unit" data-unit-display>cm</span></div>
+            <p class="asr-helper" id="asr-erect-help">Measure in the same position. We show both results separately rather than averaging them.</p>
+
+            <p class="asr-error" id="asr-error" role="alert" hidden></p>
+            <button class="asr-submit" type="submit">Calculate my size reference <span aria-hidden="true">→</span></button>
+            <p class="asr-privacy">Your measurements stay in your browser. This tool does not send or store them.</p>
+          </form>
+        </section>
+
+        <aside class="asr-panel asr-results" aria-labelledby="asr-results-title">
+          <span class="asr-step-tag">02 / YOUR SIZE REFERENCE</span>
+          <h2 id="asr-results-title">Your measurement, made useful.</h2>
+          <div id="asr-empty" class="asr-empty"><div class="asr-empty-icon" aria-hidden="true">◌</div><p>Enter your circumference to see the equivalent diameter and what to check before choosing a ring.</p></div>
+          <div id="asr-output" class="asr-output" aria-live="polite" hidden>
+            <p class="asr-output-kicker" id="asr-placement"></p>
+            <div class="asr-number-card"><span class="asr-card-label">SOFT MEASUREMENT · EQUIVALENT DIAMETER</span><div><strong id="asr-diameter-mm"></strong><span>mm</span></div><small id="asr-diameter-in"></small></div>
+            <div class="asr-stat-row"><div><span>Measured circumference</span><strong id="asr-circumference"></strong></div><div id="asr-erect-row" hidden><span>Erect cross-check</span><strong id="asr-erect-diameter"></strong></div></div>
+            <p id="asr-difference" class="asr-difference" hidden></p>
+            <div class="asr-result-advice"><h3>Before you choose a ring</h3><p id="asr-type-advice"></p><p>Use the maker’s <strong>inner diameter or stated fit range</strong> for the same wearing position. Material, stretch, and ring shape affect the feel. The equivalent diameter above is a measurement reference, <strong>not a guaranteed ring size</strong>.</p></div>
+          </div>
+          <div class="asr-safety"><span aria-hidden="true">✳</span><p><strong>Comfort comes first.</strong> Remove a ring immediately if you feel pain, numbness, or notice a concerning color change. A <a href="https://www.sextherapylondon.nhs.uk/sexual-difficulties/our-self-help-booklets/getting-and-keeping-erections/print" target="_blank" rel="noopener noreferrer">NHS sexual health guide</a> recommends wearing a cock ring for no more than 20 minutes at a time.</p></div>
+          <a class="asr-shop-link" href="https://anesidoralove.com/product-category/all-sex-toys/vibrating-penis-rings/">Browse Anesidora penis rings <span aria-hidden="true">↗</span></a>
+        </aside>
+      </div>
+
+      <section class="asr-guide" id="asr-guide" aria-labelledby="asr-guide-title">
+        <span class="asr-step-tag">THE MEASURING GUIDE</span>
+        <h2 id="asr-guide-title">Three steps to a useful measurement.</h2>
+        <div class="asr-guide-grid"><article><span>01</span><h3>Choose the position</h3><p>A shaft ring and a ring worn behind the testicles need different measurements. Measure where the product will actually sit.</p></article><article><span>02</span><h3>Mark the circumference</h3><p>Wrap soft string around that spot without causing discomfort. Mark the overlap, straighten the string, and measure the marked length.</p></article><article><span>03</span><h3>Check the product chart</h3><p>Use the calculated diameter to read that product’s fit guidance. Flexible, adjustable, and rigid designs do not fit alike.</p></article></div>
+      </section>
+
+      <section class="asr-explore" aria-labelledby="asr-explore-title">
+        <div class="asr-section-heading"><div><span class="asr-step-tag">EXPLORE THE STYLES</span><h2 id="asr-explore-title">See how different rings are built.</h2></div><p>These are examples to explore after measuring, not automatic size matches. Check each product’s own fit details before choosing.</p></div>
+        <div class="asr-product-grid">
+          <a class="asr-product-card" href="https://anesidoralove.com/product/stretch-adjustable-penis-and-testicle-ring/"><span class="asr-product-photo"><img src="https://anesidoralove.com/wp-content/uploads/2026/09/Stretch-Adjustable-Penis-and-Testicle-Ring-3-600x600.webp" onerror="this.onerror=null;this.src='https://anesidoralove.com/wp-content/uploads/2026/09/Stretch-Adjustable-Penis-and-Testicle-Ring-3-300x300.webp';" alt="Stretch adjustable penis and testicle ring" width="600" height="600" loading="lazy" decoding="async"></span><span class="asr-product-copy"><small>ADJUSTABLE DESIGN</small><strong>Stretch – Adjustable Penis and Testicle Ring</strong><span>View product ↗</span></span></a>
+          <a class="asr-product-card" href="https://anesidoralove.com/product/s-hande-reversible-couple-cock-ring/"><span class="asr-product-photo"><img src="https://anesidoralove.com/wp-content/uploads/2026/09/S-HANDE-Reversible-Couple-Cock-Ring-2-600x600.webp" onerror="this.onerror=null;this.src='https://anesidoralove.com/wp-content/uploads/2026/09/S-HANDE-Reversible-Couple-Cock-Ring-2-300x300.webp';" alt="S-HANDE reversible couple cock ring" width="600" height="600" loading="lazy" decoding="async"></span><span class="asr-product-copy"><small>COUPLES DESIGN</small><strong>S-HANDE Reversible Couple Cock Ring</strong><span>View product ↗</span></span></a>
+          <a class="asr-product-card" href="https://anesidoralove.com/product/swivel-ring-vibrating-anal-plug-with-cock-ring/"><span class="asr-product-photo"><img src="https://anesidoralove.com/wp-content/uploads/2026/07/SwivelPulseAppProstateMassager_4_%E7%9C%8B%E5%9B%BE%E7%8E%8B-600x600.jpg" onerror="this.onerror=null;this.src='https://anesidoralove.com/wp-content/uploads/2026/07/SwivelPulseAppProstateMassager_4_%E7%9C%8B%E5%9B%BE%E7%8E%8B-300x300.jpg';" alt="Swivel ring vibrating anal plug with cock ring" width="600" height="600" loading="lazy" decoding="async"></span><span class="asr-product-copy"><small>RING + ANAL TOY</small><strong>Swivel Ring – Vibrating Anal Plug with Cock Ring</strong><span>View product ↗</span></span></a>
+        </div>
+        <p class="asr-collection-link">Want to see the full range? <a href="https://anesidoralove.com/product-category/all-sex-toys/vibrating-penis-rings/">Explore Anesidora’s penis rings</a>.</p>
+      </section>
+
+      <section class="asr-reading" aria-labelledby="asr-reading-title"><span class="asr-step-tag">KEEP EXPLORING</span><h2 id="asr-reading-title">Fit is only part of the choice.</h2><p class="asr-reading-intro">Once you have a size reference, compare the features and wearing styles that matter to you.</p><div class="asr-reading-grid">
+        <a href="https://anesidoralove.com/6-best-adjustable-cock-rings/"><small>01 / ADJUSTABILITY</small><strong>Find a ring you can fine-tune</strong><span>Compare adjustable cock rings and how their fit systems work. <b aria-hidden="true">↗</b></span></a>
+        <a href="https://anesidoralove.com/7-best-remote-control-cock-rings/"><small>02 / CONTROL</small><strong>Explore remote control rings</strong><span>See how control methods and ring designs differ. <b aria-hidden="true">↗</b></span></a>
+        <a href="https://anesidoralove.com/6-best-couples-cock-rings/"><small>03 / PARTNER PLAY</small><strong>Compare couples cock rings</strong><span>Look at designs made for shared stimulation. <b aria-hidden="true">↗</b></span></a>
+        <a href="https://anesidoralove.com/best-6-cock-ring-butt-plugs/"><small>04 / COMBINATION TOYS</small><strong>See ring and butt plug combinations</strong><span>Explore wearable designs that combine two functions. <b aria-hidden="true">↗</b></span></a>
+      </div></section>
+
+      <section class="asr-faq" aria-labelledby="asr-faq-title"><span class="asr-step-tag">QUICK ANSWERS</span><h2 id="asr-faq-title">A few things worth knowing.</h2><div class="asr-faq-grid"><article><h3>How does the calculator convert circumference to diameter?</h3><p>It divides circumference by π. For example, a 15 cm circumference is about 47.7 mm in equivalent circular diameter. This is a conversion, not a universal product size.</p></article><article><h3>Should I measure soft or erect?</h3><p>Start with a comfortable soft measurement and repeat in the same position when erect as a cross-check. Substantially different readings call for another measurement before selecting a ring.</p></article><article><h3>Can I use the same number for a metal ring?</h3><p>Do not treat the converted number as a metal ring recommendation. A rigid ring cannot stretch, so follow that maker’s sizing and removal guidance carefully; beginners may prefer an adjustable or stretchy option.</p></article></div></section>
+
+      <footer class="asr-footer"><span>ANESIDORA<span class="asr-brand-dot">.</span></span><p>Made to help you measure with more confidence.</p><small>Educational sizing reference. Individual product fit varies.</small></footer>
+    </div>
+  </main>
+  <script>
+/* Anesidora Cock Ring Size Finder. No external requests or measurement storage. */
+(() => {
+  'use strict';
+  const form = document.getElementById('asr-form');
+  if (!form) return;
+
+  const softInput = document.getElementById('asr-soft');
+  const erectInput = document.getElementById('asr-erect');
+  const error = document.getElementById('asr-error');
+  let unit = 'cm';
+
+  const asCm = value => unit === 'in' ? value * 2.54 : value;
+  const diameterMm = circumferenceCm => circumferenceCm * 10 / Math.PI;
+  const display = (number, decimals = 1) => number.toFixed(decimals).replace(/\.0$/, '');
+  const selected = name => form.querySelector(`input[name="${name}"]:checked`).value;
+
+  function clearResult() {
+    document.getElementById('asr-output').hidden = true;
+    document.getElementById('asr-empty').hidden = false;
+    error.hidden = true;
+    softInput.removeAttribute('aria-invalid');
+    erectInput.removeAttribute('aria-invalid');
+  }
+
+  function switchUnit(next) {
+    if (next === unit) return;
+    // Convert typed measurements instead of silently changing their meaning.
+    [softInput, erectInput].forEach(input => {
+      if (input.value.trim() === '') return;
+      const numeric = Number(input.value);
+      if (Number.isFinite(numeric)) input.value = String(Number((next === 'in' ? numeric / 2.54 : numeric * 2.54).toFixed(6)));
+    });
+    unit = next;
+    document.querySelectorAll('.asr-unit').forEach(button => {
+      const active = button.dataset.unit === unit;
+      button.classList.toggle('is-active', active);
+      button.setAttribute('aria-pressed', String(active));
+    });
+    document.querySelectorAll('[data-unit-display]').forEach(label => { label.textContent = unit; });
+    softInput.placeholder = unit === 'cm' ? 'e.g. 14.5' : 'e.g. 5.7';
+    erectInput.placeholder = unit === 'cm' ? 'e.g. 15' : 'e.g. 5.9';
+    if (!document.getElementById('asr-output').hidden) calculate();
+  }
+
+  function fail(message, input) {
+    error.textContent = message;
+    error.hidden = false;
+    if (input) {
+      input.setAttribute('aria-invalid', 'true');
+      input.focus();
+    }
+    document.getElementById('asr-output').hidden = true;
+    document.getElementById('asr-empty').hidden = false;
+  }
+
+  function calculate() {
+    error.hidden = true;
+    softInput.removeAttribute('aria-invalid');
+    erectInput.removeAttribute('aria-invalid');
+    const soft = Number(softInput.value);
+    const erectProvided = erectInput.value.trim() !== '';
+    const erect = erectProvided ? Number(erectInput.value) : null;
+
+    if (softInput.value.trim() === '' || !Number.isFinite(soft) || soft <= 0 || asCm(soft) > 100) {
+      fail('Enter a positive soft circumference in the selected unit.', softInput);
+      return;
+    }
+    if (erectProvided && (!Number.isFinite(erect) || erect <= 0 || asCm(erect) > 100)) {
+      fail('Enter a positive erect circumference, or leave this optional field blank.', erectInput);
+      return;
+    }
+
+    const softCm = asCm(soft);
+    const mm = diameterMm(softCm);
+    const placement = selected('placement');
+    const ringType = selected('ringType');
+
+    document.getElementById('asr-placement').textContent = placement === 'base' ? 'WORN AROUND PENIS + TESTICLES' : 'WORN AROUND PENIS ONLY';
+    document.getElementById('asr-diameter-mm').textContent = display(mm);
+    document.getElementById('asr-diameter-in').textContent = `${display(mm / 25.4, 2)} in equivalent diameter`;
+    document.getElementById('asr-circumference').textContent = `${display(softCm)} cm / ${display(softCm / 2.54, 2)} in`;
+
+    const erectRow = document.getElementById('asr-erect-row');
+    const difference = document.getElementById('asr-difference');
+    erectRow.hidden = !erectProvided;
+    difference.hidden = true;
+    if (erectProvided) {
+      const erectCm = asCm(erect);
+      document.getElementById('asr-erect-diameter').textContent = `${display(diameterMm(erectCm))} mm / ${display(diameterMm(erectCm) / 25.4, 2)} in`;
+      // A 10% difference is only a prompt to recheck technique, not a clinical threshold.
+      if (Math.abs(erectCm - softCm) / softCm > 0.10) {
+        difference.textContent = 'Your two readings differ by more than 10%. Double-check that you measured the same position and used the same string tension. Do not average them automatically.';
+        difference.hidden = false;
+      }
+    }
+
+    const advice = {
+      stretchy: 'For a stretchy ring, check the product’s stated minimum and maximum fit or stretch range. The unstretched opening alone may not tell you how it will feel.',
+      adjustable: 'For an adjustable ring, check the product’s usable opening range and how it releases. Start at a comfortable setting.',
+      rigid: 'Rigid rings do not stretch. Do not choose one from this conversion alone; follow the specific maker’s sizing and removal instructions. An adjustable or stretchy ring is a simpler starting point.'
+    };
+    document.getElementById('asr-type-advice').textContent = advice[ringType];
+    document.getElementById('asr-empty').hidden = true;
+    document.getElementById('asr-output').hidden = false;
+  }
+
+  form.addEventListener('submit', event => { event.preventDefault(); calculate(); });
+  document.querySelectorAll('.asr-unit').forEach(button => button.addEventListener('click', () => switchUnit(button.dataset.unit)));
+  [softInput, erectInput].forEach(input => input.addEventListener('input', clearResult));
+  form.querySelectorAll('input[type="radio"]').forEach(input => input.addEventListener('change', clearResult));
+})();
+
+</script>
+</body>
+</html>
